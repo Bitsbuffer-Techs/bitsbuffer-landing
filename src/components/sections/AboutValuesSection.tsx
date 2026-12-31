@@ -28,7 +28,7 @@ const VALUES = [
   },
   {
     Icon: KeyRound,
-    title: 'You own what we build',
+    title: 'You own what we can build',
     body: 'No lock-in. When a project ships, the code is yours, not licensed back to you.',
   },
 ];

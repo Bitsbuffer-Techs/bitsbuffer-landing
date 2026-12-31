@@ -158,7 +158,7 @@ export default async function DomainPage({ params }: { params: Promise<{ domain:
         <CornerDots corner="bottom-right" />
         <div className="container-site relative">
           <h2 className="text-3xl md:text-4xl font-black tracking-tight text-accent-bright mb-10">
-            What we build for {page.label.toLowerCase()}
+            What we can develop for {page.label.toLowerCase()}
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {page.scenarios.map((s) => (

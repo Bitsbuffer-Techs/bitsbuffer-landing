@@ -41,6 +41,14 @@ jobs:
           APP_BUILD_TIME: ${{ github.run_started_at }}
         run: npm run build
 
+      # Next.js serves files from public/ at the site root. Google Search
+      # Console HTML-file verification looks for this exact name and body
+      # at https://bitsbuffer.com/google5397a9cd8663ff85.html
+      - name: Confirm Google site verification file
+        run: |
+          test -f public/google5397a9cd8663ff85.html
+          grep -qx 'google-site-verification: google5397a9cd8663ff85.html' public/google5397a9cd8663ff85.html
+
       - name: Create deployment package
         run: |
           tar -czf deployment.tar.gz \
@@ -51,6 +59,7 @@ jobs:
             next.config.ts \
             ecosystem.config.js \
             .build-info
+          tar -tzf deployment.tar.gz | grep -qx 'public/google5397a9cd8663ff85.html'
 
       - name: Copy package to DigitalOcean
         uses: appleboy/scp-action@v0.1.7

@@ -22,6 +22,13 @@ import CornerDots from '@/components/ui/CornerDots';
 // render lucide icons instead of a fake logo: Layers (queue), Blocks,
 // and Bot. The `short` two-letter fallback stays for any future entry
 // added without an asset.
+// PM2, JWT (jose), and Zod added 2026-09-15: all three are real,
+// verified dependencies, not invented additions. PM2 is confirmed in
+// ecosystem.config.js and deploy.sh (it's literally what reloads
+// production on every deploy). JWT/jose (the `jose` package) and
+// bcryptjs power auth in both bitsbuffer-landing and wf-engine-landing.
+// Zod is a real schema-validation dependency in both repos too. Same
+// simple-icons sourcing and authentic-brand-color convention as above.
 const STACK: { name: string; short: string; icon?: string; lucide?: LucideIcon }[] = [
   { name: 'Next.js', short: 'N.', icon: '/icons/stack/nextjs.svg' },
   { name: 'React', short: 'Rx', icon: '/icons/stack/react.svg' },
@@ -40,6 +47,9 @@ const STACK: { name: string; short: string; icon?: string; lucide?: LucideIcon }
   { name: 'GitHub Actions', short: 'Gh', icon: '/icons/stack/githubactions.svg' },
   { name: 'Blockchain', short: 'Bc', lucide: Blocks },
   { name: 'AI automation', short: 'Ai', lucide: Bot },
+  { name: 'PM2', short: 'P2', icon: '/icons/stack/pm2.svg' },
+  { name: 'JWT / jose', short: 'Jw', icon: '/icons/stack/jsonwebtokens.svg' },
+  { name: 'Zod', short: 'Zd', icon: '/icons/stack/zod.svg' },
 ];
 
 const STATS = [
@@ -58,7 +68,7 @@ export default function DarkScaleSection() {
       <CornerDots corner="bottom-right" />
 
       {/* container-fluid instead of container-site, same reasoning as
-          Header/Hero: 17 tiles need the extra width to actually spread
+          Header/Hero: 20 tiles need the extra width to actually spread
           out, container-site's narrower cap was squeezing them into a
           tighter block than the section had room for. Heading and intro
           copy keep their own max-w-2xl/max-w-xl caps for readable line

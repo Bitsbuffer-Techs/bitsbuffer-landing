@@ -41,11 +41,10 @@ export default function AboutPage() {
         breadcrumbItems={[{ label: 'Home', href: '' }, { label: 'About', href: '/about' }]}
         heading={
           <>
-            A software studio with a <span className="text-accent">real address,</span> a real team, and
-            work you can check.
+            Good software starts with <span className="text-accent">understanding the problem,</span> not choosing the technology.
           </>
         }
-        subtext="Bitsbuffer is a Pakistan-based studio that has spent years building production software for real clients. Workflow Engine is the product that grew out of that work."
+        subtext="Bitsbuffer is a Pakistan-based software studio helping businesses turn ideas, operational challenges, and complex workflows into practical digital products. We believe in honest discovery, thoughtful engineering, and building around real users rather than forcing businesses into generic templates. Workflow Engine is our own expression of those principles."
         ctaLabel="Start a project"
         ctaHref="/contact"
         secondaryLink={{ label: 'Read our blog', href: '/blog' }}

@@ -14,6 +14,12 @@ import { siteConfig } from '@/lib/site-config';
 // available on Edge.
 export const runtime = 'nodejs';
 
+// Inquiries go to hr@bitsbuffer.com (Adnan, 2026-10-20). Kept separate from
+// siteConfig.contact.email so the public mailto link on /contact and the
+// Footer is not changed.
+// Override with CONTACT_TO in .env.local.
+const RECIPIENT = process.env.CONTACT_TO?.trim() || 'hr@bitsbuffer.com';
+
 const sanitize = (value: unknown, max = 500): string =>
   typeof value === 'string'
     ? value.replace(/<[^>]*>/g, '').replace(/[<>"'`]/g, '').trim().slice(0, max)
@@ -153,7 +159,7 @@ export async function POST(request: Request) {
 
     await transporter.sendMail({
       from: smtpUser,
-      to: siteConfig.contact.email,
+      to: RECIPIENT,
       cc: siteConfig.contact.cc,
       replyTo: email,
       subject: `New Bitsbuffer inquiry from ${name}`,

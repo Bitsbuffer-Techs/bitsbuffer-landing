@@ -46,7 +46,7 @@ export default function AboutOriginSection() {
         <p className="text-white/70 leading-relaxed max-w-2xl mb-4">
           Bitsbuffer started as a studio that takes on custom software for other companies. E-commerce
           platforms, fintech tools, ERP systems, agri-tech products. That work never stopped. It is still
-          most of what we build today.
+          most of what we can build today.
         </p>
         <p className="text-white/70 leading-relaxed max-w-2xl mb-12">
           Workflow Engine came out of a different pattern. We kept rebuilding the same HR and operations

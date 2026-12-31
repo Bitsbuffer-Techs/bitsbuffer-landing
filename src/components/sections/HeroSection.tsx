@@ -88,20 +88,23 @@ export default function HeroSection() {
               LCP instead, since that text painted immediately and this one
               didn't. Left permanently static so it's part of the first
               real paint. See docs/09_remediation_plan.md loop 3. */}
-          <h1
-            className="font-black tracking-tight text-text-primary leading-[1.03] mb-5"
-            style={{ fontSize: 'clamp(2.6rem, 4.2vw, 4rem)' }}
-          >
-            Custom software engineered around{' '}
-            <span className="text-accent">how your team actually works.</span>
-          </h1>
-          <p
-            className="text-lg text-text-secondary max-w-xl leading-relaxed mb-8 animate-fade-up"
-            style={{ animationDelay: '200ms' }}
-          >
-            Bitsbuffer builds production-grade platforms across {siteConfig.industriesList}.
-            Workflow Engine, our flagship product, is the proving ground for everything we ship.
-          </p>
+        <h1
+  className="font-black tracking-tight text-text-primary leading-[1.03] mb-5"
+  style={{ fontSize: 'clamp(2.6rem, 4.2vw, 4rem)' }}
+>
+  Bitsbuffer where{' '}
+  <span className="text-accent">digital ambition becomes real.</span>
+</h1>
+
+<p
+  className="text-lg text-text-secondary max-w-xl leading-relaxed mb-8 animate-fade-up"
+  style={{ animationDelay: '200ms' }}
+>
+  We help businesses turn ideas and complex requirements into custom software,
+  web applications, AI-enabled tools, and workflow automation. Our team brings
+  hands-on experience across diverse industries, with every project shaped
+  around real business needs rather than a ready-made solution.
+</p>
           <div className="flex flex-wrap gap-4 mb-10 animate-fade-up" style={{ animationDelay: '300ms' }}>
             <Link href="/contact" className="btn-primary btn-lg">
               Book a discovery call

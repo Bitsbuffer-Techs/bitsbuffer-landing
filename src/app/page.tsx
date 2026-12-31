@@ -71,18 +71,21 @@ export const metadata: Metadata = {
   title: `Custom software studio behind Workflow Engine | ${siteConfig.name}`,
   // Shortened from 198 to 149 characters (2026-08-05): recommended range
   // is 120-160, the full industries list pushed it well past that.
-  description: 'Bitsbuffer builds custom software engineered around how your team actually works, across e-commerce, fintech, ERP, and more. Home of Workflow Engine.',
+  description: 'Bitsbuffer is a custom software development company with production experience across e-commerce, fintech, ERP, and more. Home of Workflow Engine.',
   keywords: [
     'custom software development',
+    'custom software development company',
+    'saas development company',
     'workflow automation',
     'enterprise software',
     'fintech development',
     'ecommerce engineering',
+    'erp development',
     'workflow engine',
   ],
   openGraph: {
     title: 'Custom software studio behind Workflow Engine',
-    description: `Bitsbuffer builds custom software engineered around how your team actually works, across ${siteConfig.industriesList}.`,
+    description: `Bitsbuffer builds custom software with production experience across ${siteConfig.industriesList}. Home of Workflow Engine.`,
     url: siteConfig.url,
     siteName: siteConfig.name,
     images: [
@@ -98,7 +101,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Custom software studio behind Workflow Engine',
-    description: 'Bitsbuffer builds custom software engineered around how your team actually works.',
+    description: 'Bitsbuffer is a custom software development company built on production experience, not templates.',
     images: [`${siteConfig.url}/api/og?title=Bitsbuffer`],
   },
   alternates: {
@@ -118,7 +121,7 @@ const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: `Custom software studio behind Workflow Engine | ${siteConfig.name}`,
-  description: `Custom software studio building production-grade platforms for ${siteConfig.industriesList}, and the studio behind Workflow Engine.`,
+  description: `Custom software development company with production experience across ${siteConfig.industriesList}, and the studio behind Workflow Engine.`,
   url: siteConfig.url,
   breadcrumb: {
     '@type': 'BreadcrumbList',

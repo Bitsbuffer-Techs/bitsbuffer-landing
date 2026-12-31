@@ -19,11 +19,11 @@ export default function ServicesHero() {
       breadcrumbItems={[{ label: 'Home', href: '' }, { label: 'Services', href: '/services' }]}
       heading={
         <>
-          Custom software, built the same disciplined way we build{' '}
+          Custom software, shaped by the same engineering discipline behind{' '}
           <span className="text-accent">Workflow Engine</span>.
         </>
       }
-      subtext={`Bitsbuffer takes on production builds across ${siteConfig.industriesList}, scoped through real discovery, then audited the same six ways every release of our own flagship product is.`}
+      subtext={`We bring software development experience across ${siteConfig.industriesList}. Rather than starting with ready-made solutions, we begin with discovery and shape each system around your workflows, requirements, and technical environment.`}
       ctaLabel="Start a project"
       ctaHref="/contact"
       secondaryLink={{ label: 'See the 6-pass audit', href: '#audit' }}

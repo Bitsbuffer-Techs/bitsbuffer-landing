@@ -52,35 +52,35 @@ const TABS: { key: string; label: string; Icon: typeof ShoppingCart; scenarios: 
       {
         key: 'storefront',
         title: 'Storefront & checkout',
-        body: 'Storefronts, checkout, and fulfillment systems designed to hold up under real order volume, not a demo cart.',
+        body: 'We can design and develop custom storefronts, checkout experiences, and commerce applications around your business requirements.',
         image: '/images/ecommerce-storefront-checkout.jpg',
         alt: 'Checkout and payment screen for an e-commerce store, shown on laptop and phone',
       },
       {
         key: 'inventory',
         title: 'Inventory & fulfillment',
-        body: 'Stock levels synced across every sales channel in real time, so nothing sells out on the site while it is still sitting in the warehouse.',
+        body: 'We can develop inventory management systems that sync stock levels across every sales channel in real time.',
         image: '/images/ecommerce-inventory-fulfillment.jpg',
         alt: 'Warehouse barcode scan next to an inventory dashboard showing stock synced across sales channels',
       },
       {
         key: 'payments',
         title: 'Payments & reconciliation',
-        body: 'Gateway integrations and settlement reports that match what landed in the bank, not what the dashboard estimates.',
+        body: 'We can develop payment gateways, integrations, and settlement reports that match what landed in the bank.',
         image: '/images/ecommerce-payments-reconciliation.jpg',
         alt: 'Payment reconciliation dashboard showing settled and matched transactions',
       },
       {
         key: 'accounts',
         title: 'Accounts & loyalty',
-        body: 'Customer accounts, saved carts, and loyalty points that stay accurate across web, app, and in-store, so a reward earned in one channel works in every other one.',
+        body: 'Create customer accounts, loyalty features, rewards, personalization, and customer-management experiences.',
         image: '/images/ecommerce-accounts-loyalty.jpg',
         alt: 'Customer account app showing loyalty points balance and available rewards',
       },
       {
         key: 'returns',
         title: 'Returns & support',
-        body: 'Return and refund workflows tied to inventory and payments, so a processed refund updates stock and the ledger at the same time, not three separate tickets later.',
+        body: 'Develop structured returns, refund, support, and post-purchase workflows for your customers and internal teams.',
         image: '/images/ecommerce-returns-support.jpg',
         alt: 'Returns and support dashboard next to a packed return box with shipping label',
       },
@@ -94,7 +94,7 @@ const TABS: { key: string; label: string; Icon: typeof ShoppingCart; scenarios: 
       {
         key: 'trade-finance',
         title: 'Payments & trade finance',
-        body: 'Trade finance, payments, and reporting systems built to be auditable from day one, not patched for compliance later.',
+        body: 'We can build payment, transaction, trade finance, and reporting workflows around your operational and business requirements.',
         image: '/images/fintech.jpg',
         alt: 'Completing a mobile card payment next to a laptop, representing a fintech payments flow',
       },
@@ -136,7 +136,7 @@ const TABS: { key: string; label: string; Icon: typeof ShoppingCart; scenarios: 
       {
         key: 'field-ops',
         title: 'Field operations',
-        body: 'Built for the people using it in the field, not just the office looking at a dashboard.',
+        body: 'We can design software around real field workflows, not just the dashboards used to manage them.',
         image: '/images/agritech-field-operations.jpg',
         alt: 'Field worker in a high-visibility vest checking a tablet in a crop field, with data overlay icons showing connected field operations',
       },
@@ -178,7 +178,7 @@ const TABS: { key: string; label: string; Icon: typeof ShoppingCart; scenarios: 
       {
         key: 'order-revenue',
         title: 'Order & revenue management',
-        body: 'Order, invoice, and revenue management built to grow with the business instead of blocking it.',
+        body: 'We can design order, invoicing, and revenue management workflows that adapt as your business grows..',
         image: '/images/erp-order-revenue-management.jpg',
         alt: 'A package labeled "Order Online" on a windowsill, representing order and revenue management',
       },
@@ -438,10 +438,11 @@ export default function SolutionsExplorerSection() {
             lists by product. */}
         <div className="flex items-baseline justify-between mb-10 flex-wrap gap-3">
           <h2 className="text-3xl md:text-4xl font-black tracking-tight text-accent-bright">
-            Find the solution built for your industry
+            Software expertise for your industry
           </h2>
           <Link href="/services" className="text-sm font-semibold text-accent-bright hover:text-accent">
-            View all services
+            Explore how our software development capabilities can be applied to the
+            workflows, challenges, and digital needs of different industries.
             <ArrowRight className="inline w-3.5 h-3.5 ml-1" aria-hidden="true" />
           </Link>
         </div>
@@ -455,11 +456,10 @@ export default function SolutionsExplorerSection() {
               key={t.key}
               type="button"
               onClick={() => selectTab(i)}
-              className={`relative flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-center transition-colors overflow-hidden ${
-                activeTab === i
+              className={`relative flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-center transition-colors overflow-hidden ${activeTab === i
                   ? 'gloss-accent text-white'
                   : 'border border-border text-text-secondary hover:text-text-primary'
-              }`}
+                }`}
               aria-pressed={activeTab === i}
             >
               <t.Icon className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
@@ -515,9 +515,8 @@ export default function SolutionsExplorerSection() {
                       {s.title}
                     </span>
                     <ChevronDown
-                      className={`h-4 w-4 flex-shrink-0 text-text-muted transition-transform duration-200 ${
-                        isActive ? 'rotate-180' : ''
-                      }`}
+                      className={`h-4 w-4 flex-shrink-0 text-text-muted transition-transform duration-200 ${isActive ? 'rotate-180' : ''
+                        }`}
                       aria-hidden="true"
                     />
                   </button>

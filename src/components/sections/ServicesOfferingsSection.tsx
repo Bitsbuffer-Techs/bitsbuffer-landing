@@ -54,7 +54,7 @@ export default function ServicesOfferingsSection() {
   return (
     <section
       className="section relative overflow-hidden border-y border-border-subtle bg-surface-raised"
-      aria-label="What we build"
+      aria-label="What we can build"
     >
       {/* First real corner-dot section on this page (ServicesHero uses the
           dot-wave instead), starts the alternation at top-left/bottom-right

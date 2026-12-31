@@ -71,11 +71,11 @@ export const domainPages: DomainPage[] = [
     title: 'Custom E-Commerce Software Development | Bitsbuffer',
     metaDescription:
       'Storefront, checkout, inventory, and fulfillment systems built to hold up under real order volume. Custom e-commerce software from Bitsbuffer.',
-    h1: 'Custom e-commerce software built for real order volume, not a demo cart',
+    h1: 'Custom e-commerce software shaped around real business needs',
     answerBlock:
-      'Bitsbuffer builds storefront, checkout, inventory, and fulfillment systems scoped around how your store actually sells, not a generic template. Stock levels sync across every channel in real time, so a traffic spike does not turn into an oversold product or a support queue.',
+      'Bitsbuffer can design and develop storefront, checkout, inventory, and fulfillment workflows around the way your business sells and operates. Inventory, orders, and sales channels can be connected to improve stock visibility, reduce overselling risk, and help teams respond more effectively as order volume grows.',
     subtext:
-      'Off-the-shelf platforms are fast to start but rarely fit a store with real complexity. We build the parts that need to be exact.',
+      'We can design and develop the parts that need to match your operations more closely, from storefront and checkout experiences to inventory, payments, integrations, and fulfillment.',
     scenarios: [
       {
         key: 'storefront',
@@ -148,17 +148,17 @@ export const domainPages: DomainPage[] = [
     eyebrow: 'Custom fintech software development',
     title: 'Custom Fintech Software Development | Bitsbuffer',
     metaDescription:
-      'Payments, compliance, lending, and reconciliation systems built to be auditable from day one. Custom fintech software from Bitsbuffer.',
-    h1: 'Custom fintech software built to be auditable from day one',
+      'We can build payment, transaction, trade finance, and reporting workflows around your operational and business requirements.',
+    h1: 'Custom FinTech software designed around real financial workflows',
     answerBlock:
-      'Bitsbuffer builds payments, compliance, lending, and reconciliation systems with the audit trail built in from the start, not patched on after a regulator asks for it. Reporting, risk flagging, and reconciliation run off live transaction data, not a monthly manual review.',
+      'Bitsbuffer can design and develop payment, compliance, lending, and reconciliation workflows around your business requirements, with auditability considered from the start. Reporting, risk monitoring, and reconciliation can be structured around live transaction data where the project requires it, reducing reliance on manual periodic reviews.',
     subtext:
-      'Fintech buying cycles are long and the stakes are real. We treat security and correctness as engineering requirements, not marketing language.',
+      'FinTech systems require careful handling of transactions, data, approvals, and reporting. We can design and develop custom financial software around your operational requirements, with security, traceability, and correctness treated as core engineering considerations from the start.',
     scenarios: [
       {
         key: 'trade-finance',
         title: 'Payments & trade finance',
-        body: 'Trade finance, payments, and reporting systems built to be auditable from day one, not patched for compliance later.',
+        body: 'We can build payment, transaction, trade finance, and reporting workflows around your operational and business requirements.',
         image: '/images/fintech.jpg',
         alt: 'Completing a mobile card payment next to a laptop, representing a fintech payments flow',
       },
@@ -227,16 +227,16 @@ export const domainPages: DomainPage[] = [
     title: 'Agri-Tech Software Development | Bitsbuffer',
     metaDescription:
       'Field operations, dairy management, yield monitoring, and harvest-season logistics software built for the field, not just the office. Bitsbuffer.',
-    h1: 'Agri-tech software built for the field, not just the office',
+    h1: 'Agri-tech software designed around real field operations',
     answerBlock:
-      'Bitsbuffer builds field operations, dairy management, yield monitoring, and advisory software designed for the people using it in the field. Data is logged per field or per animal, not per farm, so a decision is based on this week, not last season.',
+      'Agriculture software needs to work for the people using it in the field as well as the teams managing operations from the office. We can design mobile-friendly tools, workflows, and data systems around real agricultural processes and day-to-day operational needs.',
     subtext:
       'Software that only works from an office desk does not get adopted in the field. We build for the person holding the phone in the field first.',
     scenarios: [
       {
         key: 'field-ops',
         title: 'Field operations',
-        body: 'Built for the people using it in the field, not just the office looking at a dashboard.',
+        body: 'We can design software around real field workflows, not just the dashboards used to manage them.',
         image: '/images/agritech-field-operations.jpg',
         alt: 'Field worker in a high-visibility vest checking a tablet in a crop field, with data overlay icons showing connected field operations',
       },
@@ -305,16 +305,16 @@ export const domainPages: DomainPage[] = [
     title: 'Custom ERP Software Development | Bitsbuffer',
     metaDescription:
       'Order, inventory, finance, and reporting connected to one system built around how your business actually works. Custom ERP from Bitsbuffer.',
-    h1: 'Custom ERP built around how your business actually works',
+    h1: 'Custom ERP designed around your business operations',
     answerBlock:
-      'Bitsbuffer builds order, revenue, procurement, and HR/payroll systems connected to one core, so a change in one place shows up everywhere else the same day, not at month end. Approval chains and permission levels match how the business is structured, not a generic role template.',
+      'Bitsbuffer can design and develop order, revenue, procurement, and HR/payroll workflows within a connected business system, helping data move consistently across teams and processes. Approval flows, access levels, and reporting can be structured around how your organization actually operates rather than a one-size-fits-all role model.',
     subtext:
-      'Packaged ERP assumes a generic workflow. We build the version that matches how your business is actually structured.',
+      'Off-the-shelf ERP platforms can handle common processes, but they may not reflect how every organization actually operates. We can design and develop ERP workflows around your structure, teams, approvals, reporting, and day-to-day business requirements.',
     scenarios: [
       {
         key: 'order-revenue',
         title: 'Order & revenue management',
-        body: 'Order, invoice, and revenue management built to grow with the business instead of blocking it.',
+        body: 'We can design order, invoicing, and revenue management workflows that adapt as your business grows.',
         image: '/images/erp-order-revenue-management.jpg',
         alt: 'Order and revenue management dashboard showing invoices and revenue tracking connected to one ERP core',
       },
@@ -385,9 +385,9 @@ export const domainPages: DomainPage[] = [
       'Patient records, scheduling, billing, and telehealth systems designed around real clinical workflows. Custom healthcare software from Bitsbuffer.',
     h1: 'Healthcare software designed around real clinical workflows',
     answerBlock:
-      'Bitsbuffer builds patient records, scheduling, billing, and telehealth systems designed to follow a person across visits and providers instead of living in whichever system a department happens to use. Access logs and audit trails are built in from day one, not bolted on later.',
+      'Bitsbuffer can design and develop patient records, scheduling, billing, and telehealth workflows around the needs of healthcare providers and patients. Systems can be structured to connect information across visits and teams, with access controls, activity logs, and audit trails considered from the beginning of the project.',
     subtext:
-      "We're upfront about what we have and haven't shipped in this domain yet, and we scope compliance honestly rather than claim certifications we don't hold.",
+      "Healthcare software needs to fit the people, processes, and operational realities behind patient care. We can design and develop systems around clinical and administrative workflows, while defining security, privacy, and compliance requirements clearly for each project.",
     scenarios: [
       {
         key: 'records',
@@ -461,11 +461,11 @@ export const domainPages: DomainPage[] = [
     title: 'Logistics Software Development | Bitsbuffer',
     metaDescription:
       'Fleet tracking, warehouse management, route optimization, and carrier billing systems built around how freight actually moves. Bitsbuffer.',
-    h1: 'Logistics software built around how freight actually moves',
+    h1: 'Logistics software designed around real operational workflows',
     answerBlock:
-      'Bitsbuffer builds fleet tracking, warehouse management, route optimization, and carrier billing systems matched to your actual operation, not a generic template that fights your floor plan or route pattern. A delay shows up in dispatch before a customer has to call and ask.',
+      'Bitsbuffer can design and develop fleet tracking, warehouse management, route planning, and carrier billing workflows around the realities of your operation. Systems can be structured to reflect your actual routes, facilities, teams, and processes, with timely operational data helping dispatch and support teams respond to delays more efficiently.',
     subtext:
-      "We're upfront about what we have and haven't shipped in this domain yet, and we scope every engagement through the same discovery-first process regardless.",
+      "Logistics software needs to reflect how shipments, teams, partners, and information move across the operation. We can design and develop systems around dispatch, tracking, documentation, approvals, and reporting, starting with discovery and shaping the solution around your specific processes and requirements.",
     scenarios: [
       {
         key: 'fleet',
@@ -539,11 +539,11 @@ export const domainPages: DomainPage[] = [
     title: 'EdTech Software Development | Bitsbuffer',
     metaDescription:
       'Course delivery, enrollment, grading, and parent portal systems built for how an institution actually teaches. Custom edtech from Bitsbuffer.',
-    h1: 'EdTech software built for how an institution actually teaches',
+    h1: 'EdTech software designed around how institutions teach and operate',
     answerBlock:
-      'Bitsbuffer builds course delivery, enrollment, grading, and parent portal systems around how your institution actually teaches, not a generic learning management shell. Attendance, grading, and fees roll up automatically instead of a spreadsheet rebuilt by hand every term.',
+      'Bitsbuffer can design and develop course delivery, enrollment, grading, attendance, fee management, and parent portal workflows around the way your institution operates. These systems can connect academic and administrative data to reduce manual processes and give staff, students, and parents a more consistent view of information.',
     subtext:
-      "We're upfront about what we have and haven't shipped in this domain yet, and we scope every engagement through the same discovery-first process regardless.",
+      "Education technology needs to fit the way institutions deliver learning, manage academic processes, and support students and staff. We can design and develop EdTech systems around real institutional workflows, starting with discovery and shaping each engagement around specific academic and operational requirements.",
     scenarios: [
       {
         key: 'course-delivery',
@@ -617,11 +617,11 @@ export const domainPages: DomainPage[] = [
     title: 'Real Estate Software Development | Bitsbuffer',
     metaDescription:
       'Listings, lease management, maintenance requests, and rent reconciliation systems built around how a brokerage actually sells. Bitsbuffer.',
-    h1: 'Real estate software built around how a brokerage actually sells',
+    h1: 'Real estate software designed around how property businesses operate',
     answerBlock:
-      'Bitsbuffer builds listings/CRM, lease management, maintenance request, and rent reconciliation systems matched to how your brokerage or portfolio actually operates. Rent and escrow reconcile against lease terms automatically, closing the gap between what is owed and what gets recorded.',
+      'Bitsbuffer can design and develop listings and CRM, lease management, maintenance request, and rent reconciliation workflows around the way your brokerage or property portfolio operates. Financial and lease data can be connected to help teams track amounts due, payments received, and outstanding balances more consistently while reducing manual reconciliation work.',
     subtext:
-      "We're upfront about what we have and haven't shipped in this domain yet, and we scope every engagement through the same discovery-first process regardless.",
+      "Real estate businesses often involve complex sales, listings, client communication, approvals, and transaction workflows. We can design and develop software around these processes, starting with discovery and shaping the system around the way your brokerage, agency, or property operation actually works.",
     scenarios: [
       {
         key: 'listings-crm',
