@@ -60,6 +60,17 @@ done
 if [ "$HTTP_CODE" = "200" ]; then
     echo "Health check passed."
 
+    VERIFY_BODY=$(curl -s http://127.0.0.1:3010/google5397a9cd8663ff85.html || true)
+    if ! printf '%s\n' "$VERIFY_BODY" | grep -q 'google-site-verification: google5397a9cd8663ff85.html'; then
+        echo "Google site verification file check FAILED!"
+        echo "Response: $VERIFY_BODY"
+        HTTP_CODE="verification-failed"
+    else
+        echo "Google site verification file is reachable."
+    fi
+fi
+
+if [ "$HTTP_CODE" = "200" ]; then
     rm -f /tmp/deployment.tar.gz /tmp/deploy.sh
 
     # Keep latest 5 releases
